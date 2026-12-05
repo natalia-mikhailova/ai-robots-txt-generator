@@ -1,0 +1,16 @@
+{
+  "name": "ai-robots-txt-generator",
+  "version": "1.0.0",
+  "description": "Generate and validate AI-crawler-friendly robots.txt files for AEO/GEO (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot, Bingbot, Google-Extended).",
+  "type": "module",
+  "bin": {
+    "ai-robots": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node ./index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
